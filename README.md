@@ -6,6 +6,7 @@
 Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack web apps
 
 [![Email](https://img.shields.io/badge/Email-myeboah133%40st.ug.edu.gh-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:myeboah133@st.ug.edu.gh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcel_Yeboah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcel-yeboah-ba40b2415)
 [![GitHub](https://img.shields.io/badge/GitHub-cooking336--1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cooking336-1)
 [![DevCongress](https://img.shields.io/badge/DevCongress-Connect-0A66C2?style=for-the-badge)](https://connect.devcongress.org/)
 
@@ -16,7 +17,7 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 ### About Me
 
 - 💻 Backend-first developer working primarily with **Python, Django & Django REST Framework**
-- 🌐 Building full-stack interfaces with **TypeScript, React & Next.js**
+- 🌐 Building full-stack interfaces with **TypeScript, React, React Native (Expo) & Next.js**
 - 🎓 Computer Science student at the **University of Ghana**
 - 🔐 Focused on clean API design, authentication/RBAC, real-time systems (WebSockets), and database integrity
 - 📍 Based in **Accra, Ghana** — open to remote opportunities and collaboration
@@ -46,6 +47,10 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
@@ -54,6 +59,8 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase_FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -62,6 +69,7 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 
 #### Testing & Code Quality
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
@@ -72,8 +80,17 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 
 ### Things I've Been Building
 
-- **[MMRA-AI](https://github.com/cooking336-1/MMRA-AI)** — A chatbot for understanding the 1992 Constitution of Ghana.  
-  *Stack: Python*
+- **NearFix** — Hyperlocal marketplace connecting citizens in Ghana with verified artisans (plumbers, electricians, mechanics), plus community reporting of local infrastructure hazards. I'm the lead contributor across both halves of the stack.  
+  - **Backend:** JWT auth with OTP registration, lockout and rate throttling; Celery background tasks and SMS dispatch; bookings with GhanaPost GPS addressing and object-level permissions; dual-party escrow PIN release and Mobile Money payment webhooks with HMAC verification; multi-step KYC; real-time chat with Redis presence, typing indicators and single-use WebSocket tickets; live GPS tracking consumer; idempotency middleware for offline sync; community issues app; Firebase push notifications.  
+  - **Frontend (mobile & web):** Most of the Expo / React Native app: auth and onboarding, home search, artisan profiles, booking, payment and escrow flows, chat, live-tracking map, issue reporting and feed, notifications, dark mode, and a NetInfo offline mutation queue.  
+  - **DevSecOps:** GitHub Actions CI with an 85% coverage gate, Ruff/Mypy, Gitleaks, Bandit, Trivy, pip-audit, and Schemathesis API fuzzing (DAST), backed by unit and cross-domain integration test suites.  
+  *Stack: Django · DRF · Channels · Daphne · PostgreSQL · Redis · Celery · Firebase · React Native · Expo · TypeScript · Zustand · TanStack Query*
+
+- **Kimpo Business Tracker** · [Live demo](https://kimpo-mirror.vercel.app/) — Offline-first PWA and inventory/POS system built for an automotive spare-parts importer and retailer in Abossey-Okai, Accra, delivered as a real client project. I was the team's Product/Client Manager and an implementer.  
+  - **Frontend:** Built most of the React + TypeScript app: login and protected routes, role-based dashboards (Admin, Sales, Warehouse Manager, Accountant), staff management, inventory with discounts and product visibility, stock requests, sale recording, a notification centre, and admin settings. Also built the offline sync layer (Dexie / IndexedDB), the service worker with caching, push and background sync, and Vitest test suites.  
+  - **Backend:** Staff onboarding with encrypted temporary passwords, password change and reset, standardized user roles, the notifications app, stock-request syncing, and production CORS configuration.  
+  - **Delivery:** GitHub Actions CI for lint and tests, repository mirroring, Vercel + Render deployment, client handoff, user manual, and release documentation.  
+  *Stack: React · TypeScript · Vite · PWA (Workbox) · Dexie · Vitest · Django · DRF · PostgreSQL*
 
 - **[Mage Books SaaS](https://github.com/cooking336-1/magebooks-SAAS)** — Multi-tenant accounting platform tailored for businesses in Ghana, featuring JWT auth, role-based access, background workers, and cloud storage integration.  
   *Stack: Next.js · React · TypeScript · Tailwind CSS · Django · DRF · PostgreSQL · Redis · Celery*
@@ -105,6 +122,6 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 ### Connect
 
 - 📧 Email: [myeboah133@st.ug.edu.gh](mailto:myeboah133@st.ug.edu.gh)
-- 💼 LinkedIn: *(add your link)*
+- 💼 LinkedIn: [linkedin.com/in/marcel-yeboah-ba40b2415](https://www.linkedin.com/in/marcel-yeboah-ba40b2415)
 - 𝕏 Twitter / X: *(add your link)*
 - 🌐 Portfolio: *(add your link)*
