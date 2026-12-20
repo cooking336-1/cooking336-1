@@ -92,8 +92,16 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
   - **Delivery:** GitHub Actions CI for lint and tests, repository mirroring, Vercel + Render deployment, client handoff, user manual, and release documentation.  
   *Stack: React · TypeScript · Vite · PWA (Workbox) · Dexie · Vitest · Django · DRF · PostgreSQL*
 
-- **[Mage Books SaaS](https://github.com/cooking336-1/magebooks-SAAS)** — Multi-tenant accounting platform tailored for businesses in Ghana, featuring JWT auth, role-based access, background workers, and cloud storage integration.  
-  *Stack: Next.js · React · TypeScript · Tailwind CSS · Django · DRF · PostgreSQL · Redis · Celery*
+- **[Mage Books SaaS](https://github.com/iyaddeen23/magebooks-SAAS)** · [Live app](https://magebooks-saas.vercel.app) — Multi-tenant accounting platform for businesses in Ghana, built around a double-entry ledger and GRA tax compliance (VAT Act 1151). I'm the primary contributor: about 188 of the repo's 198 commits.  
+  - **Backend:** Most of the Django backend:
+    - **Tenancy & auth:** multi-tenancy with tenant-isolation middleware and RBAC (owner, auditor read-only); JWT cookie auth with refresh-token rotation, signup, and rate-limited password reset with Brevo email.
+    - **Accounting:** an immutable double-entry ledger (chart of accounts, journal entries, monthly snapshots, trial balance, P&L, balance sheet); invoicing with sequential numbers, Luhn payment references, credit notes and offline PDF generation.
+    - **Tax & payroll:** a statutory tax engine (VAT, PAYE, SSNIT, WHT) with a GRA E-VAT clearance worker and QR codes; payroll approval with TOTP 2FA and bulk Mobile Money payouts.
+    - **Payments & audit:** Paystack and Hubtel gateway adapters with reconciliation; an immutable audit trail with SHA-256 verification and audit-package exports to Cloudflare R2.
+    - **Infrastructure:** Redis idempotency middleware, Fernet PII encryption with blind indexes, and Hubtel SMS via Celery.
+  - **Frontend:** Connected the Next.js app to the backend: auth and onboarding wizard, dashboard overview, invoices, contacts, ledgers and transactions, financial reports with CSV export, payroll, payments, receipts, accounts payable, fixed assets, inventory, period closing, users and access, and the security log. Added an encrypted IndexedDB offline draft queue, a 15-minute inactivity auto-lock, a Cmd+K command palette, and Ghana Card / TIN input formatting.  
+  - **Quality & delivery:** Unit, integration, security, concurrency and stress test suites; GitHub Actions CI with Postgres, Ruff and ESLint; Gitleaks; dependency CVE fixes; Render + Vercel deployment.  
+  *Stack: Django · DRF · PostgreSQL · Redis · Celery · Cloudflare R2 · Next.js · React · TypeScript · Tailwind CSS*
 
 - **Real-Time Team & Client Chat Platform** — WebSocket-powered communication platform structured around teams, projects, roles, and clients, with Redis presence, Celery background tasks, JWT security, and direct-to-S3 media handling.  
   *Stack: Django · DRF · Channels · PostgreSQL · Redis · Celery · React · TypeScript · Docker*
