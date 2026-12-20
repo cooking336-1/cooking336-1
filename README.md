@@ -8,7 +8,7 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 [![Email](https://img.shields.io/badge/Email-myeboah133%40st.ug.edu.gh-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:myeboah133@st.ug.edu.gh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcel_Yeboah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcel-yeboah-ba40b2415)
 [![GitHub](https://img.shields.io/badge/GitHub-cooking336--1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cooking336-1)
-[![DevCongress](https://img.shields.io/badge/DevCongress-Connect-0A66C2?style=for-the-badge)](https://connect.devcongress.org/)
+[![DevCongress](https://img.shields.io/badge/DevCongress-marcelyeboah12-0A66C2?style=for-the-badge)](https://connect.devcongress.org/developer/marcelyeboah12/developers_profile#details)
 
 </div>
 
@@ -131,5 +131,6 @@ Accra, Ghana 🇬🇭 · Building reliable APIs, real-time systems & full-stack 
 
 - 📧 Email: [myeboah133@st.ug.edu.gh](mailto:myeboah133@st.ug.edu.gh)
 - 💼 LinkedIn: [linkedin.com/in/marcel-yeboah-ba40b2415](https://www.linkedin.com/in/marcel-yeboah-ba40b2415)
+- 🧑🏾‍💻 DevCongress: [connect.devcongress.org/developer/marcelyeboah12](https://connect.devcongress.org/developer/marcelyeboah12/developers_profile#details)
 - 𝕏 Twitter / X: *(add your link)*
 - 🌐 Portfolio: *(add your link)*
